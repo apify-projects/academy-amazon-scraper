@@ -6,7 +6,6 @@ import { router } from './routes.js';
 
 await Actor.init();
 
-// `apify run` fills in the input from the defaults in the input schema
 const { keyword } = await Actor.getInput();
 
 const proxyConfiguration = await Actor.createProxyConfiguration({
